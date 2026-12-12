@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4faff">
+  <title>Cwicwellan Rules</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #f7fbff 0%, #e5f4ff 55%, #d8efff 100%);
+      color: #173653;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 680px;
+      padding: 64px 36px;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(160, 207, 239, 0.5);
+      border-radius: 28px;
+      box-shadow: 0 20px 60px rgba(45, 112, 160, 0.10);
+    }
+
+    .eyebrow {
+      margin-bottom: 18px;
+      color: #4a9bcf;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin-bottom: 24px;
+      color: #174b78;
+      font-size: clamp(36px, 8vw, 54px);
+      font-weight: 800;
+      letter-spacing: -2px;
+    }
+
+    .description {
+      max-width: 490px;
+      margin: 0 auto 40px;
+      color: #58748c;
+      font-size: 16px;
+      line-height: 1.9;
+    }
+
+    .language-links {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .language-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 160px;
+      padding: 15px 28px;
+      border: 1px solid #b8ddf5;
+      border-radius: 12px;
+      background: #ffffff;
+      color: #2475ad;
+      font-size: 15px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: 0.2s ease;
+    }
+
+    .language-button.primary {
+      border-color: #328fc9;
+      background: linear-gradient(135deg, #399bd3, #2479b8);
+      color: #ffffff;
+      box-shadow: 0 6px 18px rgba(42, 133, 190, 0.2);
+    }
+
+    .language-button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 24px rgba(42, 133, 190, 0.15);
+    }
+
+    .language-button.primary:hover {
+      background: linear-gradient(135deg, #258bc9, #176da9);
+    }
+
+    footer {
+      margin-top: 48px;
+      color: #91aabd;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 48px 24px;
+      }
+
+      .language-links {
+        flex-direction: column;
+      }
+
+      .language-button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="container">
+    <p class="eyebrow">Official Rules</p>
+
+    <h1>Cwicwellan Rules</h1>
+
+    <p class="description">
+      Cwicwellan is a dynamic team sport combining elements of cricket and other ball games.
+      Explore its official rules and discover how the game is played.
+    </p>
+
+    <nav class="language-links" aria-label="Language selection">
+      <a class="language-button primary" href="/en">English</a>
+      <a class="language-button" href="/ja">Japanese</a>
+    </nav>
+
+    <footer>
+      OFFICIAL RULES OF CWICWELLAN
+    </footer>
+  </main>
+
+</body>
+</html>
